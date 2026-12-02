@@ -12,10 +12,10 @@
 Summary:	The iODBC Driver Manager
 Name:		libiodbc
 Version:	3.52.16
-Release:	1
+Release:	2
 Group:		System/Libraries
 License:	BSD
-Url:		https://www.iodbc.org/
+Url:		https://www.iodbc.org/dataspace/doc/iodbc/wiki/iodbcWiki/WelcomeVisitors
 Source0:	https://downloads.sourceforge.net/project/iodbc/iodbc/%{version}/libiodbc-%{version}.tar.gz
 %if %with gtk
 BuildRequires:	autoconf
